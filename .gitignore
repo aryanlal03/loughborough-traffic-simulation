@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Generated simulation files
+edgeData.xml
+seedTrips.xml
+routes.xml
+routes.alt.xml
+summary.xml
+tripinfo.xml
+e1_*.xml
+
+# Incomplete original network export
+simulation/osm.net.xml.gz
+
+# Raw datasets
+data/raw/
+
+# Dissertation pending publication confirmation
+docs/*.pdf
+
+# Simulation recordings
+*.mp4
+
+# Backup files
+*.bak
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
